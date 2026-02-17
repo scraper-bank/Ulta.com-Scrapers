@@ -1,0 +1,265 @@
+{
+  "appliedFilters": [],
+  "bannerImage": "https://media.ulta.com/i/ulta/skin-care-hero?w=720&fmt=webp",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ulta.com/"
+    },
+    {
+      "name": "Skin Care",
+      "url": null
+    }
+  ],
+  "categoryId": null,
+  "categoryName": "Skin Care",
+  "categoryUrl": "https://www.ulta.com/shop/skin-care",
+  "description": "Discover skincare products at Ulta Beauty. Find recommended skincare products from top brands to add to your skincare routine.",
+  "pagination": {
+    "currentPage": null,
+    "nextPageUrl": null,
+    "prevPageUrl": null,
+    "resultsPerPage": null,
+    "totalPages": null,
+    "totalResults": 12
+  },
+  "products": [
+    {
+      "availability": null,
+      "brand": "good light",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2651048?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Glazed Orbit Lip Oil",
+      "preDiscountPrice": null,
+      "price": 19.5,
+      "productId": "2651048",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.ulta.com/p/glazed-orbit-lip-oil-pimprod2056578?sku=2651048"
+    },
+    {
+      "availability": null,
+      "brand": "HERBIVORE",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2652617?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "COCO MILK Hydrating Milk Bath Soak",
+      "preDiscountPrice": null,
+      "price": 24,
+      "productId": "2652617",
+      "rating": 4.9,
+      "reviewCount": 95,
+      "url": "https://www.ulta.com/p/coco-milk-hydrating-milk-bath-soak-pimprod2056256?sku=2652617"
+    },
+    {
+      "availability": null,
+      "brand": "Naturium",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650701?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Barrier Bounce Mist",
+      "preDiscountPrice": null,
+      "price": 21.99,
+      "productId": "2650701",
+      "rating": null,
+      "reviewCount": null,
+      "url": "https://www.ulta.com/p/barrier-bounce-mist-pimprod2056896?sku=2650701"
+    },
+    {
+      "availability": null,
+      "brand": "OLEHENRIKSEN",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650610?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Pout Preserve Hydrating Peptide Lip Treatment",
+      "preDiscountPrice": 1,
+      "price": 13.8,
+      "productId": "2650610",
+      "rating": 4.5,
+      "reviewCount": 939,
+      "url": "https://www.ulta.com/p/pout-preserve-hydrating-peptide-lip-treatment-pimprod2042281?sku=2650610"
+    },
+    {
+      "availability": null,
+      "brand": "medicube",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2652451?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Hyaluronic Moisturizing Capsule Cream",
+      "preDiscountPrice": null,
+      "price": 22,
+      "productId": "2652451",
+      "rating": null,
+      "reviewCount": null,
+      "url": "https://www.ulta.com/p/hyaluronic-moisturizing-capsule-cream-pimprod2056596?sku=2652451"
+    },
+    {
+      "availability": null,
+      "brand": "Luna Daily",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650770?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "The Everywhere Wash",
+      "preDiscountPrice": null,
+      "price": 24,
+      "productId": "2650770",
+      "rating": 4.8,
+      "reviewCount": 347,
+      "url": "https://www.ulta.com/p/everywhere-wash-pimprod2056336?sku=2650770"
+    },
+    {
+      "availability": null,
+      "brand": "L'Oréal",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650689?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Age Perfect Serum Le Duo",
+      "preDiscountPrice": null,
+      "price": 36.99,
+      "productId": "2650689",
+      "rating": 4.4,
+      "reviewCount": 48,
+      "url": "https://www.ulta.com/p/age-perfect-serum-le-duo-pimprod2056672?sku=2650689"
+    },
+    {
+      "availability": null,
+      "brand": "La Roche-Posay",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650480?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Hyalu B5 Suractivated Face Cream",
+      "preDiscountPrice": 39.99,
+      "price": 35.99,
+      "productId": "2650480",
+      "rating": 4.6,
+      "reviewCount": 1600,
+      "url": "https://www.ulta.com/p/hyalu-b5-suractivated-face-cream-pimprod2056174?sku=2650480"
+    },
+    {
+      "availability": null,
+      "brand": "TULA",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2532484?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "24-7 Moisture Hydrating Day & Night Cream",
+      "preDiscountPrice": 88,
+      "price": 20,
+      "productId": "2532484",
+      "rating": 4.6,
+      "reviewCount": 4005,
+      "url": "https://www.ulta.com/p/24-7-moisture-hydrating-day-night-cream-xlsImpprod18731039?sku=2532484"
+    },
+    {
+      "availability": null,
+      "brand": "BYOMA",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650544?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Bio-Collagen Radiance Facial Mask",
+      "preDiscountPrice": null,
+      "price": 17.99,
+      "productId": "2650544",
+      "rating": 5,
+      "reviewCount": 6,
+      "url": "https://www.ulta.com/p/bio-collagen-radiance-facial-mask-pimprod2056785?sku=2650544"
+    },
+    {
+      "availability": null,
+      "brand": "PEACH & LILY",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2648706?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Super Root Ginseng Facial Oil",
+      "preDiscountPrice": null,
+      "price": 55,
+      "productId": "2648706",
+      "rating": 3.9,
+      "reviewCount": 24,
+      "url": "https://www.ulta.com/p/super-root-ginseng-facial-oil-pimprod2055948?sku=2648706"
+    },
+    {
+      "availability": null,
+      "brand": "Bubble",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2649406?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "SOFT SWERVE Barrier Restore Balm",
+      "preDiscountPrice": null,
+      "price": 18,
+      "productId": "2649406",
+      "rating": 4.8,
+      "reviewCount": 284,
+      "url": "https://www.ulta.com/p/soft-swerve-barrier-restore-balm-pimprod2056176?sku=2649406"
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "All Skin Care",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/all"
+    },
+    {
+      "name": "Cleansers",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/cleansers"
+    },
+    {
+      "name": "Moisturizers",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/moisturizers"
+    },
+    {
+      "name": "Treatment & Serums",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/treatment-serums"
+    },
+    {
+      "name": "Eye Treatments",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/eye-treatments"
+    },
+    {
+      "name": "Suncare",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/body-care/suncare"
+    },
+    {
+      "name": "Skincare Tools",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/tools-brushes/skincare-tools"
+    },
+    {
+      "name": "Travel Size Skin Care",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/travel-size-skin-care"
+    },
+    {
+      "name": "Skin Gifts",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/gifts/by-category/skin-gifts"
+    },
+    {
+      "name": "Dermatologist Recommended",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/dermatologist-recommended"
+    },
+    {
+      "name": "K-Beauty",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/k-beauty"
+    }
+  ]
+}

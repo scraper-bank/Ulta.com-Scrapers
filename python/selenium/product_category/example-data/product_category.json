@@ -1,0 +1,265 @@
+{
+  "appliedFilters": [],
+  "bannerImage": "https://media.ulta.com/i/ulta/skin-care-hero?w=720&fmt=webp",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ulta.com/"
+    },
+    {
+      "name": "Skin Care",
+      "url": null
+    }
+  ],
+  "categoryId": "skin-care",
+  "categoryName": "Skin Care",
+  "categoryUrl": "https://www.ulta.com/shop/skin-care",
+  "description": "Discover skincare products at Ulta Beauty. Find recommended skincare products from top brands to add to your skincare routine. Free standard shipping on any $35 purchase✔ Unlock  $5 off* just for joining✔ Birthday Perks✔ Points = $ off a purchaseBrowse More in Skin CareCleansers and Face Wash | Moisturizers | Skin Treatments & Serums | Eye Treatments | Suncare | Skin Supplements| Skincare Tools| Travel Size Skin Care| Skin Gifts| Dermatologist Recommended Skin CareFind Your Skin Care Routine at Ulta BeautyAt Ulta Beauty, we know your skin is as unique as you are. That’s why we’re dedicated to helping you find skincare that fits you perfectly.Need some inspiration? Check out our Skin Care Buying Guides for top-rated recommendations.For a truly personalized routine, take our Skin Care Quiz.Hydrating products for dry skinWave goodbye to dryness with our range of hydrating products, including face moisturizers, serums and masks infused with hyaluronic acid and ceramides to replenish and lock in moisture.Calm breakouts with acne treatmentsTake control of breakouts with our targeted acne solutions. From purifying salicylic acid cleansers to hardworking benzoyl peroxide spot treatments and hydrating oil-free moisturizers, we’ve got everything you need to clear your skin—without drying it out.Soften fine lines with anti-aging productsRetinol creams to refine, peptide serums to rejuvenate, and collagen-boosting treatments to restore—they’re all here to smooth fine lines and bring out your natural glow.Exfoliating products for radiant skinSmooth and brighten with our exfoliating products, including AHA and BHA facial peels, scrubs and enzyme masks that gently remove dead skin cells and reveal smoother skin.Sun protection must havesProtect your skin from harmful UV rays with our suncare essentials. From lightweight daily SPFs to mineral-based options, these essentials provide broad-spectrum protection for all skin types.Frequently Asked QuestionsWhat is the best skincare routine?The best skincare routine depends on your skin type and concerns, but a good foundation includes cleansing, moisturizing and sun protection. Start with a cleanser to remove dirt and oil, followed by a serum or treatment targeting specific concerns like hydration, acne, or fine lines. Lock in moisture with a moisturizer suited to your skin type, and finish with a broad-spectrum SPF during the day. For added benefits, consider exfoliating a few times a week and incorporating eye creams or masks for extra care.What does dermatologist recommended skin care mean?Dermatologist-recommended skincare refers to products that have been tested or reviewed by dermatologists and are generally considered safe and effective for various skin types. These products often contain clinically proven ingredients like retinol, hyaluronic acid, ceramides, and antioxidants to address specific skin concerns. They are typically non-comedogenic, fragrance-free and suitable for sensitive skin, ensuring they meet high dermatological standards. However, it's always best to consult with your own dermatologist for personalized advice.Discover our Dermatologist Recommended Buying Guide for more.Related Content: Teen and Tween Skincare Faves, Best Makeup Remover, HSA/FSA Eligible Skincare, Best Vitamin C Products for Face, Best Niacinamide Products, Best Korean Skin Care Products, Trending Skincare",
+  "pagination": {
+    "currentPage": 1,
+    "nextPageUrl": null,
+    "prevPageUrl": null,
+    "resultsPerPage": null,
+    "totalPages": null,
+    "totalResults": null
+  },
+  "products": [
+    {
+      "availability": "in_stock",
+      "brand": "good light",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2651048?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Glazed Orbit Lip Oil",
+      "preDiscountPrice": null,
+      "price": 19.5,
+      "productId": "2651048",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.ulta.com/p/glazed-orbit-lip-oil-pimprod2056578?sku=2651048"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "HERBIVORE",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2652617?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "COCO MILK Hydrating Milk Bath Soak",
+      "preDiscountPrice": null,
+      "price": 24,
+      "productId": "2652617",
+      "rating": 4.9,
+      "reviewCount": 95,
+      "url": "https://www.ulta.com/p/coco-milk-hydrating-milk-bath-soak-pimprod2056256?sku=2652617"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Naturium",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650701?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Barrier Bounce Mist",
+      "preDiscountPrice": null,
+      "price": 21.99,
+      "productId": "2650701",
+      "rating": null,
+      "reviewCount": null,
+      "url": "https://www.ulta.com/p/barrier-bounce-mist-pimprod2056896?sku=2650701"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "OLEHENRIKSEN",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650610?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Pout Preserve Hydrating Peptide Lip Treatment",
+      "preDiscountPrice": 23,
+      "price": 13.8,
+      "productId": "2650610",
+      "rating": 4.5,
+      "reviewCount": 939,
+      "url": "https://www.ulta.com/p/pout-preserve-hydrating-peptide-lip-treatment-pimprod2042281?sku=2650610"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "medicube",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2652451?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Hyaluronic Moisturizing Capsule Cream",
+      "preDiscountPrice": null,
+      "price": 22,
+      "productId": "2652451",
+      "rating": null,
+      "reviewCount": null,
+      "url": "https://www.ulta.com/p/hyaluronic-moisturizing-capsule-cream-pimprod2056596?sku=2652451"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Luna Daily",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650770?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "The Everywhere Wash",
+      "preDiscountPrice": null,
+      "price": 24,
+      "productId": "2650770",
+      "rating": 4.8,
+      "reviewCount": 347,
+      "url": "https://www.ulta.com/p/everywhere-wash-pimprod2056336?sku=2650770"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "L'Oréal",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650689?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Age Perfect Serum Le Duo",
+      "preDiscountPrice": null,
+      "price": 36.99,
+      "productId": "2650689",
+      "rating": 4.4,
+      "reviewCount": 48,
+      "url": "https://www.ulta.com/p/age-perfect-serum-le-duo-pimprod2056672?sku=2650689"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "La Roche-Posay",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650480?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Hyalu B5 Suractivated Face Cream",
+      "preDiscountPrice": null,
+      "price": 35.99,
+      "productId": "2650480",
+      "rating": 4.6,
+      "reviewCount": 1600,
+      "url": "https://www.ulta.com/p/hyalu-b5-suractivated-face-cream-pimprod2056174?sku=2650480"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "TULA",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2532484?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "24-7 Moisture Hydrating Day & Night Cream",
+      "preDiscountPrice": null,
+      "price": 20,
+      "productId": "2532484",
+      "rating": 4.6,
+      "reviewCount": 4005,
+      "url": "https://www.ulta.com/p/24-7-moisture-hydrating-day-night-cream-xlsImpprod18731039?sku=2532484"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "BYOMA",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2650544?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Bio-Collagen Radiance Facial Mask",
+      "preDiscountPrice": null,
+      "price": 17.99,
+      "productId": "2650544",
+      "rating": 5,
+      "reviewCount": 6,
+      "url": "https://www.ulta.com/p/bio-collagen-radiance-facial-mask-pimprod2056785?sku=2650544"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "PEACH & LILY",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2648706?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Super Root Ginseng Facial Oil",
+      "preDiscountPrice": null,
+      "price": 55,
+      "productId": "2648706",
+      "rating": 3.9,
+      "reviewCount": 24,
+      "url": "https://www.ulta.com/p/super-root-ginseng-facial-oil-pimprod2055948?sku=2648706"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Bubble",
+      "currency": "USD",
+      "image": "https://media.ulta.com/i/ulta/2649406?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "SOFT SWERVE Barrier Restore Balm",
+      "preDiscountPrice": null,
+      "price": 18,
+      "productId": "2649406",
+      "rating": 4.8,
+      "reviewCount": 284,
+      "url": "https://www.ulta.com/p/soft-swerve-barrier-restore-balm-pimprod2056176?sku=2649406"
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "Shop AllAll Skin Care",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/all"
+    },
+    {
+      "name": "Cleansers",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/cleansers"
+    },
+    {
+      "name": "Moisturizers",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/moisturizers"
+    },
+    {
+      "name": "Treatment & Serums",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/treatment-serums"
+    },
+    {
+      "name": "Eye Treatments",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/eye-treatments"
+    },
+    {
+      "name": "Suncare",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/body-care/suncare"
+    },
+    {
+      "name": "Skincare Tools",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/tools-brushes/skincare-tools"
+    },
+    {
+      "name": "Travel Size Skin Care",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/travel-size-skin-care"
+    },
+    {
+      "name": "Skin Gifts",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/gifts/by-category/skin-gifts"
+    },
+    {
+      "name": "Dermatologist Recommended",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/dermatologist-recommended"
+    },
+    {
+      "name": "K-Beauty",
+      "productCount": null,
+      "url": "https://www.ulta.com/shop/skin-care/k-beauty"
+    }
+  ]
+}

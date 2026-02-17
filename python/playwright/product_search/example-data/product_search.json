@@ -1,0 +1,2946 @@
+{
+  "breadcrumbs": [],
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "nextPageUrl": "https://www.ulta.com/search?search=hair+shampoo&page=2",
+    "previousPageUrl": null,
+    "totalPages": null
+  },
+  "products": [
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.2,
+        "reviewCount": 3838,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OLAPLEX",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2591015?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "No.4 Bond Maintenance Strengthening and Reparative Hair Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 56,
+        "minPrice": 16
+      },
+      "productId": "2591015",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/no4-bond-maintenance-strengthening-reparative-hair-shampoo-pimprod2029348?sku=2591015",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 55,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "NUTRAFOL",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2644739?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Root Purifier Scalp Microbiome Shampoo for Thinning Hair",
+      "preDiscountPrice": null,
+      "price": 44,
+      "priceRange": null,
+      "productId": "2644739",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/root-purifier-scalp-microbiome-shampoo-thinning-hair-pimprod2053189?sku=2644739",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sale",
+          "type": "deal"
+        }
+      ],
+      "brand": "Oliere Paris",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005904?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Valour Hair Shampoo",
+      "preDiscountPrice": 69,
+      "price": 58.65,
+      "priceRange": null,
+      "productId": "77005904",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/valour-hair-shampoo-mkt77003574?sku=77005904",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sale",
+          "type": "deal"
+        }
+      ],
+      "brand": "Oliere Paris",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005905?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Ordinaire Hair Shampoo",
+      "preDiscountPrice": 69,
+      "price": 58.65,
+      "priceRange": null,
+      "productId": "77005905",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/ordinaire-hair-shampoo-mkt77003575?sku=77005905",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 82,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "New",
+          "type": "new"
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Not Your Mother's",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2649498?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "aura boost Hydrate Shampoo",
+      "preDiscountPrice": null,
+      "price": 10.99,
+      "priceRange": null,
+      "productId": "2649498",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/aura-boost-hydrate-shampoo-pimprod2056098?sku=2649498",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sale",
+          "type": "deal"
+        }
+      ],
+      "brand": "Oliere Paris",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005899?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Color E'clat Hair Shampoo",
+      "preDiscountPrice": 69,
+      "price": 58.65,
+      "priceRange": null,
+      "productId": "77005899",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/color-eclat-hair-shampoo-mkt77003569?sku=77005899",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sale",
+          "type": "deal"
+        }
+      ],
+      "brand": "Oliere Paris",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005943?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hydra Wave Hair Shampoo",
+      "preDiscountPrice": 69,
+      "price": 58.65,
+      "priceRange": null,
+      "productId": "77005943",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hydra-wave-hair-shampoo-mkt77003612?sku=77005943",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 1181,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Virtue",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2577882?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hydrating Recovery Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 78,
+        "minPrice": 18
+      },
+      "productId": "2577882",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hydrating-recovery-shampoo-pimprod2021723?sku=2577882",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 83,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "IGK",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2580355?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Legendary Dream Hair Shampoo",
+      "preDiscountPrice": null,
+      "price": 32,
+      "priceRange": null,
+      "productId": "2580355",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/legendary-dream-hair-shampoo-pimprod2024222?sku=2580355",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 9841,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Kitsch",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2592294?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Rice Water Protein Hair Shampoo Bar",
+      "preDiscountPrice": null,
+      "price": 14,
+      "priceRange": null,
+      "productId": "2592294",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/rice-water-protein-hair-shampoo-bar-pimprod2029681?sku=2592294",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 2502,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Kitsch",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2592296?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Castor Oil Nourishing Hair Shampoo Bar",
+      "preDiscountPrice": null,
+      "price": 14,
+      "priceRange": null,
+      "productId": "2592296",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/castor-oil-nourishing-hair-shampoo-bar-pimprod2029684?sku=2592296",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 189,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Eva Nyc",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2633699?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Take Care Healthy Hair Shampoo",
+      "preDiscountPrice": null,
+      "price": 14,
+      "priceRange": null,
+      "productId": "2633699",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/take-care-healthy-hair-shampoo-pimprod2049366?sku=2633699",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 244,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Only at Ulta",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "isima",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2635663?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Riquísima Hydrating Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 32,
+        "minPrice": 14
+      },
+      "productId": "2635663",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/riquisima-hydrating-shampoo-pimprod2052419?sku=2635663",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 844,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OGX",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2634846?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Bond Protein Repair Lightweight Hair Shampoo",
+      "preDiscountPrice": null,
+      "price": 9.99,
+      "priceRange": null,
+      "productId": "2634846",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/bond-protein-repair-lightweight-hair-shampoo-pimprod2049061?sku=2634846",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Daeng Gi Meo Ri",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005635?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Ohyeon Premium for Damaged Hair Shampoo",
+      "preDiscountPrice": null,
+      "price": 38,
+      "priceRange": null,
+      "productId": "77005635",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/ohyeon-premium-damaged-hair-shampoo-mkt77003319?sku=77005635",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 83,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "New",
+          "type": "new"
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Not Your Mother's",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2649492?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "aura boost Restore Shampoo",
+      "preDiscountPrice": null,
+      "price": 10.99,
+      "priceRange": null,
+      "productId": "2649492",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/aura-boost-restore-shampoo-pimprod2056413?sku=2649492",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 1301,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Kitsch",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2592298?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Tea Tree & Mint Clarifying Hair Shampoo Bar",
+      "preDiscountPrice": null,
+      "price": 14,
+      "priceRange": null,
+      "productId": "2592298",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/tea-tree-mint-clarifying-hair-shampoo-bar-pimprod2029686?sku=2592298",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 252,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Bondi Boost",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2600643?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Elixir Hair Pre-Shampoo Oil for Thicker, Stronger, Fuller-Looking Hair",
+      "preDiscountPrice": null,
+      "price": 23,
+      "priceRange": null,
+      "productId": "2600643",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/elixir-hair-pre-shampoo-oil-thicker-stronger-fuller-looking-hair-pimprod2034444?sku=2600643",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Daeng Gi Meo Ri",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005637?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Loss Care Shampoo for Damaged Hair",
+      "preDiscountPrice": null,
+      "price": 40,
+      "priceRange": null,
+      "productId": "77005637",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-loss-care-shampoo-damaged-hair-mkt77003321?sku=77005637",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 10,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Coco & Eve",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2632049?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Volumizing Shampoo",
+      "preDiscountPrice": null,
+      "price": 25,
+      "priceRange": null,
+      "productId": "2632049",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-volumizing-shampoo-pimprod2047619?sku=2632049",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 1316,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sale",
+          "type": "deal"
+        }
+      ],
+      "brand": "Particle for Men",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77002572?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Particle Hair Thickening Shampoo For Men",
+      "preDiscountPrice": 25,
+      "price": 20,
+      "priceRange": null,
+      "productId": "77002572",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/particle-hair-thickening-shampoo-men-mkt77001536?sku=77002572",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 88,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "New",
+          "type": "new"
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Not Your Mother's",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2649494?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "aura boost Thickening Shampoo",
+      "preDiscountPrice": null,
+      "price": 10.99,
+      "priceRange": null,
+      "productId": "2649494",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/aura-boost-thickening-shampoo-pimprod2056411?sku=2649494",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "New",
+          "type": "new"
+        }
+      ],
+      "brand": "Apieu",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77007121?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Raspberry Hair Vinegar Shampoo",
+      "preDiscountPrice": null,
+      "price": 20,
+      "priceRange": null,
+      "productId": "77007121",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/raspberry-hair-vinegar-shampoo-mkt77004469?sku=77007121",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 1383,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Verb",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2580712?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Ghost Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 46,
+        "minPrice": 10
+      },
+      "productId": "2580712",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/ghost-shampoo-pimprod2024723?sku=2580712",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 156,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Free Gift with purchase",
+          "type": null
+        }
+      ],
+      "brand": "Living Proof",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2635231?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Perfect Hair Day Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 82,
+        "minPrice": 17
+      },
+      "productId": "2635231",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/perfect-hair-day-shampoo-pimprod2050704?sku=2635231",
+      "variants": {
+        "variantCount": 4,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 342,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Joico",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2551484?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Weekend Hair Dry Shampoo",
+      "preDiscountPrice": null,
+      "price": 22,
+      "priceRange": null,
+      "productId": "2551484",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/weekend-hair-dry-shampoo-pimprod2008381?sku=2551484",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 111,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Bumble and bumble",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2515550?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Full Potential Hair Preserving Shampoo",
+      "preDiscountPrice": null,
+      "price": 38,
+      "priceRange": null,
+      "productId": "2515550",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/full-potential-hair-preserving-shampoo-xlsImpprod16451160?sku=2515550",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 1568,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "DS Laboratories",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77002280?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Revita High-Performance Hair DENSITY Shampoo",
+      "preDiscountPrice": null,
+      "price": 36,
+      "priceRange": null,
+      "productId": "77002280",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/revita-high-performance-hair-density-shampoo-mkt77001453?sku=77002280",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 135,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "DS Laboratories",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77002283?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Revita Extra Strength Hair DENSITY Shampoo",
+      "preDiscountPrice": null,
+      "price": 40,
+      "priceRange": null,
+      "productId": "77002283",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/revita-extra-strength-hair-density-shampoo-mkt77001456?sku=77002283",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 314,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "DS Laboratories",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005771?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Revita High-Performance Hair Density Shampoo And Conditioner Kit",
+      "preDiscountPrice": null,
+      "price": 196,
+      "priceRange": null,
+      "productId": "77005771",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/revita-high-performance-hair-density-shampoo-conditioner-kit-mkt77003391?sku=77005771",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 6,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "LUSH",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2632132?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Honey I Washed My Hair Solid Shampoo Bar",
+      "preDiscountPrice": null,
+      "price": 16,
+      "priceRange": null,
+      "productId": "2632132",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/honey-i-washed-my-hair-solid-shampoo-bar-pimprod2048095?sku=2632132",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 1079,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Virtue",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2577877?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Volumizing Full Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 78,
+        "minPrice": 44
+      },
+      "productId": "2577877",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/volumizing-full-shampoo-pimprod2021472?sku=2577877",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 107,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Not Your Mother's",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2626779?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Clean Freak Dark Hair Dry Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 17.5,
+        "minPrice": 11.99
+      },
+      "productId": "2626779",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/clean-freak-dark-hair-dry-shampoo-pimprod2045777?sku=2626779",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.1,
+        "reviewCount": 323,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "MONDAY Haircare",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2579291?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "VOLUME Shampoo with Collagen for Thin & Fine Hair",
+      "preDiscountPrice": null,
+      "price": 7.99,
+      "priceRange": null,
+      "productId": "2579291",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/volume-shampoo-with-collagen-thin-fine-hair-pimprod2022902?sku=2579291",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 97,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Not Your Mother's",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2641614?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Clean Freak Dark Hair Dry Shampoo Powder",
+      "preDiscountPrice": null,
+      "price": 11.99,
+      "priceRange": null,
+      "productId": "2641614",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/clean-freak-dark-hair-dry-shampoo-powder-pimprod2052462?sku=2641614",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 3512,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OLAPLEX",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2591014?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "No.3 Hair Perfector Pre-Shampoo Strengthening and Reparative Hair Treatment",
+      "preDiscountPrice": null,
+      "price": 30,
+      "priceRange": null,
+      "productId": "2591014",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/no3-hair-perfector-pre-shampoo-strengthening-reparative-hair-treatment-pimprod2029343?sku=2591014",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 443,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Nioxin",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2628323?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Fall Defense Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 73,
+        "minPrice": 9
+      },
+      "productId": "2628323",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-fall-defense-shampoo-pimprod2046063?sku=2628323",
+      "variants": {
+        "variantCount": 4,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Nuxe",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77003044?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Prodigieux Pre-Shampoo Nourishing Mask",
+      "preDiscountPrice": null,
+      "price": 42.5,
+      "priceRange": null,
+      "productId": "77003044",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-prodigieux-pre-shampoo-nourishing-mask-mkt77001800?sku=77003044",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 63,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Lola From Rio",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77002074?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Rapunzel Rejuvenating Shampoo for Hair Vitality",
+      "preDiscountPrice": null,
+      "price": 14.99,
+      "priceRange": null,
+      "productId": "77002074",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/rapunzel-rejuvenating-shampoo-hair-vitality-mkt77001314?sku=77002074",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.6,
+        "reviewCount": 88,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Bundle & Save!",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Joico",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2551465?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "JoiFULL Volumizing Shampoo for Plush, Long-Lasting Fullness",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 43.5,
+        "minPrice": 24
+      },
+      "productId": "2551465",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/joifull-volumizing-shampoo-plush-long-lasting-fullness-pimprod2008823?sku=2551465",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.8,
+        "reviewCount": 191,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "It's A 10",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2250245?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Miracle Moisture Daily Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 51,
+        "minPrice": 13
+      },
+      "productId": "2250245",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/miracle-moisture-daily-shampoo-xlsImpprod6481246?sku=2250245",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 351,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Virtue",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2577993?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Healthy Hair Refresh Dry Shampoo",
+      "preDiscountPrice": null,
+      "price": 38,
+      "priceRange": null,
+      "productId": "2577993",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/healthy-hair-refresh-dry-shampoo-pimprod2021787?sku=2577993",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 2971,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Free Gift with purchase",
+          "type": null
+        }
+      ],
+      "brand": "Living Proof",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2604512?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Perfect Hair Day Dry Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 45,
+        "minPrice": 18
+      },
+      "productId": "2604512",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/perfect-hair-day-dry-shampoo-pimprod2037265?sku=2604512",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Pete & Pedro",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77001784?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Scalp Massager Shampoo Hair Brush",
+      "preDiscountPrice": null,
+      "price": 13.75,
+      "priceRange": null,
+      "productId": "77001784",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/scalp-massager-shampoo-hair-brush-mkt77001079?sku=77001784",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 361,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "DS Laboratories",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77002282?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Revita.CBD Super Antioxidant Hair DENSITY CBD Shampoo",
+      "preDiscountPrice": null,
+      "price": 40,
+      "priceRange": null,
+      "productId": "77002282",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/revitacbd-super-antioxidant-hair-density-cbd-shampoo-mkt77001455?sku=77002282",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.6,
+        "reviewCount": 710,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Sexy Hair",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2558780?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Big Sexy Hair Volumizing Dry Shampoo Residue-Free Finish",
+      "preDiscountPrice": null,
+      "price": 21.95,
+      "priceRange": null,
+      "productId": "2558780",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/big-sexy-hair-volumizing-dry-shampoo-residue-free-finish-xlsImpprod4270035?sku=2558780",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Cricket",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2646069?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hapi So Clean Scalp Shampoo Hair Brush",
+      "preDiscountPrice": null,
+      "price": 10.5,
+      "priceRange": null,
+      "productId": "2646069",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hapi-so-clean-scalp-shampoo-hair-brush-pimprod2052640?sku=2646069",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 1063,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Virtue",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2592070?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Flourish Volumizing Keratin Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 46,
+        "minPrice": 20
+      },
+      "productId": "2592070",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/flourish-volumizing-keratin-shampoo-pimprod2029672?sku=2592070",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Nuxe",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77003038?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Prodigieux High Shine Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 35,
+        "minPrice": 25
+      },
+      "productId": "77003038",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-prodigieux-high-shine-shampoo-mkt77001795?sku=77003038",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 501,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Redken",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2580404?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hair Cleansing Cream Clarifying Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 56,
+        "minPrice": 29
+      },
+      "productId": "2580404",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hair-cleansing-cream-clarifying-shampoo-pimprod2014463?sku=2580404",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 1050,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Biolage",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2637944?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Smooth Proof Shampoo Frizzy Hair",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 45,
+        "minPrice": 26
+      },
+      "productId": "2637944",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/smooth-proof-shampoo-frizzy-hair-pimprod2051437?sku=2637944",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 391,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Nioxin",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2623080?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Scalp + Hair Thickening System 1 Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 53,
+        "minPrice": 27
+      },
+      "productId": "2623080",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/scalp-hair-thickening-system-1-shampoo-pimprod2044554?sku=2623080",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 818,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Nioxin",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2623203?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Scalp + Hair Thickening System 2 Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 53,
+        "minPrice": 27
+      },
+      "productId": "2623203",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/scalp-hair-thickening-system-2-shampoo-pimprod2044556?sku=2623203",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 1121,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Nioxin",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2623223?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Scalp + Hair Thickening System 4 Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 53,
+        "minPrice": 27
+      },
+      "productId": "2623223",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/scalp-hair-thickening-system-4-shampoo-pimprod2044560?sku=2623223",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 1296,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Nioxin",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2623208?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Scalp + Hair Thickening System 3 Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 53,
+        "minPrice": 27
+      },
+      "productId": "2623208",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/scalp-hair-thickening-system-3-shampoo-pimprod2044557?sku=2623208",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 4187,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Free Gift with purchase",
+          "type": null
+        },
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Sol de Janeiro",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2618320?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Brazilian Joia Strengthening + Smoothing Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 26,
+        "minPrice": 12
+      },
+      "productId": "2618320",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/brazilian-joia-strengthening-smoothing-shampoo-pimprod2043092?sku=2618320",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 5630,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "Pureology",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2565096?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Hydrate Shampoo for Dry Hair",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 90,
+        "minPrice": 12
+      },
+      "productId": "2565096",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/hydrate-shampoo-dry-hair-pimprod2017791?sku=2565096",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 349,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OUAI",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2563214?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Shampoo for Medium Hair",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 64,
+        "minPrice": 16
+      },
+      "productId": "2563214",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/shampoo-medium-hair-pimprod2014607?sku=2563214",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.7,
+        "reviewCount": 689,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OUAI",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2563215?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Shampoo for Fine Hair",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 64,
+        "minPrice": 16
+      },
+      "productId": "2563215",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/shampoo-fine-hair-pimprod2014620?sku=2563215",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 349,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "Verb",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2636101?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Volume Shampoo",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 46,
+        "minPrice": 22
+      },
+      "productId": "2636101",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/volume-shampoo-pimprod2050502?sku=2636101",
+      "variants": {
+        "variantCount": 2,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 312,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": null,
+      "brand": "OUAI",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2563218?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Shampoo for Thick Hair",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 64,
+        "minPrice": 16
+      },
+      "productId": "2563218",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/shampoo-thick-hair-pimprod2014621?sku=2563218",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Daeng Gi Meo Ri",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005287?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Shampoo for Damaged Hair",
+      "preDiscountPrice": null,
+      "price": 37,
+      "priceRange": null,
+      "productId": "77005287",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/shampoo-damaged-hair-mkt77002972?sku=77005287",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Online only",
+          "type": null
+        }
+      ],
+      "brand": "Daeng Gi Meo Ri",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/77005284?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "Shampoo for All Hair Types",
+      "preDiscountPrice": null,
+      "price": 37,
+      "priceRange": null,
+      "productId": "77005284",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/shampoo-all-hair-types-mkt77002969?sku=77005284",
+      "variants": null,
+      "videos": []
+    },
+    {
+      "additionalImages": [],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 333,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": null,
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Sponsored",
+          "type": null
+        }
+      ],
+      "brand": "MONDAY Haircare",
+      "category": null,
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "",
+          "url": "https://media.ulta.com/i/ulta/2579293?w=400&$ProductCardNeutralBGLight$&h=400&fmt=auto"
+        }
+      ],
+      "isSponsored": false,
+      "keyFeatures": [],
+      "name": "SMOOTH Shampoo for Curly & Frizzy Hair with Wheat Protein",
+      "preDiscountPrice": null,
+      "price": null,
+      "priceRange": {
+        "currency": "USD",
+        "maxPrice": 13.99,
+        "minPrice": 3.49
+      },
+      "productId": "2579293",
+      "promotions": [],
+      "reviews": [],
+      "seller": null,
+      "serialNumbers": [],
+      "shipping": null,
+      "specifications": [],
+      "url": "https://www.ulta.com/p/smooth-shampoo-curly-frizzy-hair-with-wheat-protein-pimprod2022884?sku=2579293",
+      "variants": {
+        "variantCount": 3,
+        "visibleOptions": []
+      },
+      "videos": []
+    }
+  ],
+  "recommendations": {
+    "relatedProducts": []
+  },
+  "relatedSearches": [],
+  "searchMetadata": {
+    "query": "",
+    "resultsDisplayed": 3,
+    "searchType": "keyword",
+    "searchUrl": "https://www.ulta.com/search?search=",
+    "totalResults": 1796
+  },
+  "sponsoredProducts": []
+}
